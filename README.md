@@ -1,6 +1,8 @@
 # Awesome AI Agent Directories
 
+
 A comprehensive  list of the best AI agent directories available online. This curated collection includes websites and GitHub repositories that feature top AI agents, frameworks, and tools. Whether you're a developer, researcher, or entrepreneur, this list helps you discover, evaluate, and integrate the most powerful AI agents and platforms in the ecosystem.
+
 
 ## AI Agents Directories
 - [Altern AI Agents](https://altern.ai/ai-agents) - The world's largest AI agent marketplace, offering 1000+ agents across 50+ categories like productivity, coding, and voice AI.
@@ -10,10 +12,15 @@ A comprehensive  list of the best AI agent directories available online. This cu
 - [AI Agents Listing](https://aiagentslisting.com) - Curated directory of the agentic AI ecosystem: AI agents, MCP servers, and agent skills, organized by category with a free listing and dofollow backlink for makers.
 - [AI Agent Store](https://aiagentstore.ai/) - A marketplace and discovery hub with categorized agents by profession and use case. Developers can list and monetize their agents.
 - [Add AI Directory](https://addaidirectory.com/) - An online platform that catalogs and categorizes AI agents and tools. Users can easily discover, compare, and select AI solutions, while businesses can advertise featured AI agents.
+- [AI Tool Dealer](https://aitooldealer.com/) - Independent directory and 2026 pricing database cataloging 200+ AI tools and agent platforms across 10 categories with private access and local payment options.
+
+
+
 
 
 
 ## GitHub Repositories
+
 
 - [mahseema/awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools) - Diverse AI tool collection with agents for text, code, image, video, and audio generation.
 - [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) - Extensive list of autonomous agents like AutoGPT, BabyAGI, with use case filters and project metadata.
@@ -28,8 +35,13 @@ A comprehensive  list of the best AI agent directories available online. This cu
 
 
 
+
+
+
 ---
 
+
 ## ✍️ Contribute
+
 
 Know an awesome AI agent directory we missed? Found a new tool worth sharing? **Send us a pull request (PR)** to get it listed!
