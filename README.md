@@ -25,6 +25,7 @@ A comprehensive  list of the best AI agent directories available online. This cu
 - [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) - Over 200 agentic AI projects tracked and updated regularly, categorized for devs and researchers.
 - [SamurAIGPT/Best-AI-Agents](https://github.com/SamurAIGPT/Best-AI-Agents) - Popular AI agents like AutoGPT and SuperAGI listed with summaries and quick links.
 - [GetStream/ai-agent-tools-catalog](https://github.com/GetStream/ai-agent-tools-catalog) - Catalog of tools for agent integration, including databases, APIs, file systems, and cloud services.
+- [Quirk6/awesome-contractor-ai-answering-service](https://github.com/Quirk6/awesome-contractor-ai-answering-service) - Vendor-neutral curated directory of AI answering services, virtual receptionists, emergency triage checklists (CC-BY-4.0), and a 74-vendor verified pricing index for home-service contractors.
 
 
 
