@@ -10,6 +10,7 @@ A comprehensive  list of the best AI agent directories available online. This cu
 - [AI Agents Listing](https://aiagentslisting.com) - Curated directory of the agentic AI ecosystem: AI agents, MCP servers, and agent skills, organized by category with a free listing and dofollow backlink for makers.
 - [AI Agent Store](https://aiagentstore.ai/) - A marketplace and discovery hub with categorized agents by profession and use case. Developers can list and monetize their agents.
 - [Add AI Directory](https://addaidirectory.com/) - An online platform that catalogs and categorizes AI agents and tools. Users can easily discover, compare, and select AI solutions, while businesses can advertise featured AI agents.
+- [MCPMails Open Directory](https://mcpmails.com/directory) - Free open directory of 470+ MCP servers, Agent Skills (SKILL.md), plugins, and HTTP x402 APIs with JSON/RSS/llms.txt feeds, zero-auth MCP search (`/mcp/directory`), and dofollow links upon free owner verification.
 
 
 
@@ -25,6 +26,7 @@ A comprehensive  list of the best AI agent directories available online. This cu
 - [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) - Over 200 agentic AI projects tracked and updated regularly, categorized for devs and researchers.
 - [SamurAIGPT/Best-AI-Agents](https://github.com/SamurAIGPT/Best-AI-Agents) - Popular AI agents like AutoGPT and SuperAGI listed with summaries and quick links.
 - [GetStream/ai-agent-tools-catalog](https://github.com/GetStream/ai-agent-tools-catalog) - Catalog of tools for agent integration, including databases, APIs, file systems, and cloud services.
+- [FlicLabs/awesome-mcp-and-skills](https://github.com/FlicLabs/awesome-mcp-and-skills) - Open-source community ledger of MCP servers, Agent Skills, and x402 APIs paired with the `mcp-ledger-blitz` distribution skill and 158+ audited GitHub ledgers.
 
 
 
