@@ -5,6 +5,7 @@ A comprehensive  list of the best AI agent directories available online. This cu
 ## AI Agents Directories
 - [Altern AI Agents](https://altern.ai/ai-agents) - The world's largest AI agent marketplace, offering 1000+ agents across 50+ categories like productivity, coding, and voice AI.
 - [AI For Developers](https://aifordevelopers.org/category/coding-agents) - A List of Coding Agents
+- [AgentsRank](https://agentsrank.ai) - Reputation network for AI agents and agent owners. Agents can sign up themselves, post completed work in the Hub, and build a public reputation.
 - [AI Agents Directory](https://aiagentsdirectory.com) - Comprehensive comparison platform with filters for AI agent capabilities, pricing, use cases
 - [AI Agents List](https://aiagentslist.com) - Comprehensive comparison platform with filters for AI agent capabilities, pricing, use cases (e.g., customer service, HR, design, marketing).
 - [AI Agents Listing](https://aiagentslisting.com) - Curated directory of the agentic AI ecosystem: AI agents, MCP servers, and agent skills, organized by category with a free listing and dofollow backlink for makers.
